@@ -5,11 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NIKKE Việt hóa</title>
 <meta name="description" content="Bản dịch tiếng Việt do người hâm mộ làm cho NIKKE trên PC: xem phần nào đã dịch, phần nào chưa, và tải bản cài.">
+<script>try{if(localStorage.getItem('giao-dien')==='light')document.documentElement.dataset.theme='light'}catch{}</script>
 <meta name="theme-color" content="#1d120c">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M4 0h28v28l-4 4H0V4z' fill='%23d5122b'/%3E%3Cpath d='M8 25V7h4l8 11V7h4v18h-4L12 14v11z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&family=Saira+Condensed:wght@600;800&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <header class="nav">
@@ -17,6 +18,7 @@
   <nav aria-label="Các mục">
     <a href="#tien-do">Tiến độ</a><a href="#cai-dat">Cài đặt</a><a href="#hoi-dap">Hỏi đáp</a>
   </nav>
+  <button class="theme" id="doi-nen" type="button" aria-label="Chuyển sang nền sáng"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6L19 19M5 19l1.4-1.4M17.6 6.4L19 5"/></svg><svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg></button>
   <a class="btn small" href="#tai">Tải về</a>
 </header>
 
@@ -79,6 +81,6 @@
 
 <footer><div class="band"><p><b>NIKKE Việt hóa</b> là dự án của người hâm mộ, không thuộc và không được SHIFT UP hay Level Infinite bảo trợ. Hình ảnh trên trang lấy từ game; tên game, hình ảnh và nội dung gốc thuộc về chủ sở hữu.</p><a href="#dau">Về đầu trang</a></div></footer>
 <noscript><p class="band">Trang cần bật JavaScript để hiện tiến độ.</p></noscript>
-<script src="config.js"></script><script src="data.js"></script><script src="app.js"></script>
+<script src="config.js"></script><script src="data.js"></script><script src="app.js?v=2"></script>
 </body>
 </html>

@@ -5,6 +5,16 @@ const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`)
 const pct = i => { const p = i.d / i.n * 100; return p > 99 && i.d < i.n ? 99 : Math.round(p) }
 // Tên file hoặc mã lẻ không cần dịch, nên từ 99,5% trở lên coi là xong.
 const state = i => i.d / i.n >= .995 ? 'done' : i.d / i.n >= .15 ? 'doing' : 'wait'
+// Nền tối là mặc định; nhớ lựa chọn của người xem.
+const root = document.documentElement
+const label = () => { const t = root.dataset.theme === 'light' ? 'tối' : 'sáng'; $('doi-nen').ariaLabel = $('doi-nen').title = `Chuyển sang nền ${t}` }
+$('doi-nen').onclick = () => {
+  const light = root.dataset.theme !== 'light'
+  if (light) root.dataset.theme = 'light'; else delete root.dataset.theme
+  try { localStorage.setItem('giao-dien', light ? 'light' : 'dark') } catch {}
+  label()
+}
+label()
 const NAME = { done: 'Đã dịch', doing: 'Đang dịch', wait: 'Chưa dịch' }
 const vn = n => n.toLocaleString('vi-VN')
 const count = (a, s) => a.filter(i => state(i) === s).length
